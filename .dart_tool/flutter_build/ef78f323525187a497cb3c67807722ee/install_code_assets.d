@@ -1,0 +1,1 @@
+ D:\\pratice_projects\\wheather_app\\.dart_tool\\flutter_build\\ef78f323525187a497cb3c67807722ee\\native_assets.json: 
